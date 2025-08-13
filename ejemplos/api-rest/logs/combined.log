@@ -1,0 +1,2076 @@
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-11 11:01:23'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-11 11:01:23'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-11 11:01:23'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-11 11:01:23'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:36:47'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:36:47'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:36:47'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:36:47'
+}
+{
+  message: '404 - Ruta no encontrada: GET /favicon.ico - IP: ::1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:37:03'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /favicon.ico',
+  stack: 'Error: Ruta no encontrada - /favicon.ico\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at urlencodedParser (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\urlencoded.js:94:7)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9',
+  url: '/favicon.ico',
+  method: 'GET',
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+  statusCode: 404,
+  timestamp: '2025-08-12 13:37:03',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Intento de acceso sin token',
+  timestamp: '2025-08-12 13:37:33'
+}
+{
+  message: '404 - Ruta no encontrada: GET /api/auth - IP: ::1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:37:46'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/auth',
+  stack: 'Error: Ruta no encontrada - /api/auth\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:646:15\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:265:14)\n' +
+    '    at Function.handle (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:175:3)\n' +
+    '    at router (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:47:12)',
+  url: '/api/auth',
+  method: 'GET',
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+  statusCode: 404,
+  timestamp: '2025-08-12 13:37:46',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: '404 - Ruta no encontrada: GET /api/auth/register - IP: ::1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:37:55'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/auth/register',
+  stack: 'Error: Ruta no encontrada - /api/auth/register\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:646:15\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:265:14)\n' +
+    '    at Function.handle (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:175:3)\n' +
+    '    at router (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:47:12)',
+  url: '/api/auth/register',
+  method: 'GET',
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36',
+  statusCode: 404,
+  timestamp: '2025-08-12 13:37:55',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:57:52'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:57:52'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:57:52'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:57:52'
+}
+{
+  message: 'Intento de registro para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:59:18'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'a57ebca5-9be3-41db-bee6-0b68e9495376',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 13:59:19',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Usuario registrado exitosamente: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 13:59:19'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:00:03'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'a57ebca5-9be3-41db-bee6-0b68e9495376',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:00:03',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:00:03'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:02:43'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'a57ebca5-9be3-41db-bee6-0b68e9495376',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:02:43',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:02:43'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Token inválido',
+  stack: 'Error: Token inválido\n' +
+    '    at createError (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:192:19)\n' +
+    '    at file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/routes/auth.js:380:19\n' +
+    '    at file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:184:25\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\route.js:149:13)\n' +
+    '    at Route.dispatch (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\route.js:119:3)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:284:15\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)',
+  url: '/api/auth/me',
+  method: 'GET',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 401,
+  timestamp: '2025-08-12 14:02:47',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{$respons...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:04:05'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:04:08'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'a57ebca5-9be3-41db-bee6-0b68e9495376',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:04:08',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:04:08'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{$respons...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:04:11'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:33'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:33'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:33'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:33'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 65 (line 5 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 65 (line 5 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:07:40',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de registro para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:47'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:07:47',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Usuario registrado exitosamente: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:07:47'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 65 (line 5 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 65 (line 5 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:07:50',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:08:00',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:09:05',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:09:16',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:09:37'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:09:37',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:09:37'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:10:14',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:13:26',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:13:49',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:13:59'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:13:59',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:13:59'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 14:14:05'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:14:26',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:14:43'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:14:43',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:14:43'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 69 (line 7 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 69 (line 7 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:15:39',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:18:57'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:18:57',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:18:57'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:19:00'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:19:12'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:19:12',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:19:12'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{$login.r...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:19:13'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:38:54'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:38:54',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:38:54'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '"{{login.r...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:38:58'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:39:51',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:40:46',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:41:34',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:43:20'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:43:20',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:43:20'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{token}}...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:43:23'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:44:01'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:44:02',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:44:02'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:44:05'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:44:23'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:44:23',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:44:23'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:44:25'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users/%7B%7Blogin.response.body.data.tokens.accessToken%7D%7D',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:44:48'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:45:59'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:45:59',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:45:59'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:46:00'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:46:10'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'fc78b091-9f63-4ecc-8c12-77d540135d33',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 14:46:10',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 14:46:10'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  token: '{{login.re...',
+  ip: '::ffff:127.0.0.1',
+  endpoint: '/api/users/%7B%7Blogin.response.body.data.tokens.accessToken%7D%7D',
+  level: 'warn',
+  message: 'Token inválido usado',
+  timestamp: '2025-08-12 14:46:13'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:46:41',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:46:54',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 67 (line 6 column 1)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:47:20',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 63 (line 4 column 2)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 63 (line 4 column 2)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 14:47:35',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:33:50'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:33:50'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:33:50'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:33:50'
+}
+{
+  message: 'Intento de registro para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:43:24'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: '4595cb77-764b-4c4f-b731-e013471647fe',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 16:43:24',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Usuario registrado exitosamente: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:43:24'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Unexpected non-whitespace character after JSON at position 63 (line 4 column 2)',
+  stack: 'SyntaxError: Unexpected non-whitespace character after JSON at position 63 (line 4 column 2)\n' +
+    '    at JSON.parse (<anonymous>)\n' +
+    '    at parse (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\json.js:92:19)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\read.js:128:18\n' +
+    '    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)\n' +
+    '    at invokeCallback (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:238:16)\n' +
+    '    at done (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:227:7)\n' +
+    '    at IncomingMessage.onEnd (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\raw-body\\index.js:287:7)\n' +
+    '    at IncomingMessage.emit (node:events:524:28)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 400,
+  timestamp: '2025-08-12 16:44:07',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:44:21'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: '4595cb77-764b-4c4f-b731-e013471647fe',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 16:44:21',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 16:44:21'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 16:44:45'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 16:46:40'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 16:47:07'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 16:48:25'
+}
+{
+  message: '404 - Ruta no encontrada: PUT /api/auth/register - IP: ::ffff:127.0.0.1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:04:22'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/auth/register',
+  stack: 'Error: Ruta no encontrada - /api/auth/register\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:646:15\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:265:14)\n' +
+    '    at Function.handle (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:175:3)\n' +
+    '    at router (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:47:12)',
+  url: '/api/auth/register',
+  method: 'PUT',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 404,
+  timestamp: '2025-08-12 17:04:22',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: '404 - Ruta no encontrada: POST /api/users - IP: ::ffff:127.0.0.1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:05:28'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/users',
+  stack: 'Error: Ruta no encontrada - /api/users\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:646:15\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:265:14)\n' +
+    '    at Function.handle (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:175:3)\n' +
+    '    at router (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:47:12)',
+  url: '/api/users',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 404,
+  timestamp: '2025-08-12 17:05:28',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'SIGINT recibido, cerrando servidor...',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:18'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:22'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:22'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:22'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:22'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:46'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:46'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:46'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:13:46'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:14:03'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:14:03'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:14:03'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:14:03'
+}
+{
+  message: '404 - Ruta no encontrada: GET /api/stats/summary - IP: ::ffff:127.0.0.1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:15:42'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/stats/summary',
+  stack: 'Error: Ruta no encontrada - /api/stats/summary\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:11:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at urlencodedParser (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\body-parser\\lib\\types\\urlencoded.js:94:7)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9',
+  url: '/api/stats/summary',
+  method: 'GET',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 404,
+  timestamp: '2025-08-12 17:15:42',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  level: 'info',
+  message: 'Obteniendo estadísticas de usuarios',
+  timestamp: '2025-08-12 17:15:57'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:16:56'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:16:56'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:16:56'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:16:56'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  targetUserId: '2',
+  level: 'info',
+  message: 'Obteniendo usuario específico',
+  timestamp: '2025-08-12 17:17:00'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:05'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:05'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:05'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:05'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:49'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:49'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:49'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:17:49'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:05'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:05'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:05'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:05'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:35'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:35'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:35'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:18:35'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:24:59'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:24:59'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:24:59'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:24:59'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  targetUserId: '1',
+  level: 'info',
+  message: 'Obteniendo usuario específico',
+  timestamp: '2025-08-12 17:25:10'
+}
+{
+  message: '🚀 Servidor iniciado en puerto 3000',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:25:49'
+}
+{
+  message: '🌍 Entorno: development',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:25:49'
+}
+{
+  message: '📚 Documentación: http://localhost:3000/api/docs',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:25:49'
+}
+{
+  message: '💡 Esta API fue creada con asistencia de IA',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:25:49'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:25:58'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.failed',
+  email: 'test@demo.com',
+  ip: '::ffff:127.0.0.1',
+  reason: 'Usuario no encontrado',
+  timestamp: '2025-08-12 17:25:58',
+  level: 'warn',
+  message: 'Login failed'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Credenciales inválidas',
+  stack: 'Error: Credenciales inválidas\n' +
+    '    at createError (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:193:19)\n' +
+    '    at file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/routes/auth.js:200:19\n' +
+    '    at file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:185:25\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\route.js:149:13)\n' +
+    '    at validateRequest (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:222:5)\n' +
+    '    at file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:232:9\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)',
+  url: '/api/auth/login',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 401,
+  timestamp: '2025-08-12 17:25:58',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  message: 'Intento de registro para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:26:06'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'dcca2fd2-a0db-4b83-aca7-59e0bce51b2b',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 17:26:06',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Usuario registrado exitosamente: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:26:06'
+}
+{
+  message: 'Intento de login para email: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:26:08'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  event: 'auth.login',
+  userId: 'dcca2fd2-a0db-4b83-aca7-59e0bce51b2b',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  timestamp: '2025-08-12 17:26:09',
+  level: 'info',
+  message: 'User login'
+}
+{
+  message: 'Login exitoso para usuario: test@demo.com',
+  level: 'info',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:26:09'
+}
+{
+  message: '404 - Ruta no encontrada: POST /api/users - IP: ::ffff:127.0.0.1',
+  level: 'warn',
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  timestamp: '2025-08-12 17:26:26'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  error: 'Ruta no encontrada - /api/users',
+  stack: 'Error: Ruta no encontrada - /api/users\n' +
+    '    at notFound (file:///C:/Users/Karls/Desktop/devs/ai-pair-programming/ejemplos/api-rest/middleware/errorMiddleware.js:12:19)\n' +
+    '    at Layer.handle [as handle_request] (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\layer.js:95:5)\n' +
+    '    at trim_prefix (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:328:13)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:286:9\n' +
+    '    at Function.process_params (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:346:12)\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:280:10)\n' +
+    '    at C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:646:15\n' +
+    '    at next (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:265:14)\n' +
+    '    at Function.handle (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:175:3)\n' +
+    '    at router (C:\\Users\\Karls\\Desktop\\devs\\ai-pair-programming\\ejemplos\\api-rest\\node_modules\\express\\lib\\router\\index.js:47:12)',
+  url: '/api/users',
+  method: 'POST',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'vscode-restclient',
+  statusCode: 404,
+  timestamp: '2025-08-12 17:26:26',
+  level: 'warn',
+  message: 'Error del cliente:'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  filters: {
+    page: 1,
+    limit: 10,
+    search: '',
+    role: '',
+    status: '',
+    sortBy: 'createdAt',
+    sortOrder: 'desc'
+  },
+  level: 'info',
+  message: 'Listando usuarios',
+  timestamp: '2025-08-12 17:26:35'
+}
+{
+  service: 'webinar-api',
+  environment: 'development',
+  version: '1.0.0',
+  userId: '1',
+  targetUserId: '2',
+  level: 'info',
+  message: 'Obteniendo usuario específico',
+  timestamp: '2025-08-12 17:26:39'
+}

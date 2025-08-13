@@ -1,0 +1,36 @@
+### Health
+GET http://localhost:3000/health
+
+### Docs
+GET http://localhost:3000/api/docs
+
+### Register
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Test",
+    "email": "test@demo.com",
+    "password": "Test123!"
+}
+
+### @name login
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "test@demo.com",
+    "password": "Test123!"
+}
+
+### 
+GET http://localhost:3000/api/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRjY2EyZmQyLWEwZGItNGI4My1hY2E3LTU5ZTBiY2U1MWIyYiIsImVtYWlsIjoidGVzdEBkZW1vLmNvbSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MDEyMzY5LCJleHAiOjE3NTUwMTMyNjksImF1ZCI6IndlYmluYXItY2xpZW50IiwiaXNzIjoid2ViaW5hci1hcGkifQ.cVGx1nloN7LZcpQx1WocOXkzYYYQgpctO-pmKtGLItQ
+
+###
+GET http://localhost:3000/api/users/2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRjY2EyZmQyLWEwZGItNGI4My1hY2E3LTU5ZTBiY2U1MWIyYiIsImVtYWlsIjoidGVzdEBkZW1vLmNvbSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzU1MDEyMzY5LCJleHAiOjE3NTUwMTMyNjksImF1ZCI6IndlYmluYXItY2xpZW50IiwiaXNzIjoid2ViaW5hci1hcGkifQ.cVGx1nloN7LZcpQx1WocOXkzYYYQgpctO-pmKtGLItQ
+
+###
